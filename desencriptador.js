@@ -13,7 +13,7 @@ function encriptar() {
 
 function desencriptar() {
     const mensajeCifrado = document.getElementById('mensaje').value;
-    const llave = document.getElementById('encriptado').value;
+    const llave = document.getElementById('mapacheFurtivo').value;
 
     try {
         const bytes = CryptoJS.AES.decrypt(mensajeCifrado, llave);
